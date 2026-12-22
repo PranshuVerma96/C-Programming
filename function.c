@@ -1,7 +1,7 @@
 #include<stdio.h>
 // no argument no parameter not return return type
 void greet(){
-  printf("Hello C\n");
+  printf("Hello C\n");e
 }
 // with return type and no parameter
 int add(){
