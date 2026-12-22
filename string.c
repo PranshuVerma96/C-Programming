@@ -38,7 +38,7 @@ int main() {
       updateName[j] = name[i];
       j++;
     }
-    printf("Updateed name is : %s", updateName);
+    printf("Updated name is : %s", updateName);
 
 
     return 0;
