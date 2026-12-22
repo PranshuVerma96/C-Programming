@@ -1,25 +1,21 @@
 #include<stdio.h>
-union Stundent {
-  char name[5];
-  int age;
-  int marks;
+enum payment {
+  Success = 1,
+  Faild = 2,
+  Process = 3
+
 };
 int main(){
-  union Stundent s1;
+  enum payment paymentStatus;
 
-  strcpy(s1.name, "Pranshu");
-  printf("%s\n",s1.name);
-  printf("%d\n",&s1.name);
-
-  s1.age = 30;
-  printf("%d\n",s1.age);
-  printf("%d\n",&s1.age);
-
-
-  s1.marks = 90;
-
-  printf("%d\n",s1.marks);
-  printf("%d\n",&s1.marks);
-
+  if(paymentStatus = 'Success'){
+    printf("payment sucessfuly");
+  }
+  else if(paymentStatus = "Faild"){
+    printf("payment failed");
+  }
+  else{
+    printf("Payment Failed");
+  }
 
 }
