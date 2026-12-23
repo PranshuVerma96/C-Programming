@@ -3,15 +3,16 @@
 int main() {
     FILE *fp;
 
-    fp = fopen("data.txt", "w");
+    fp = fopen("data.txt", "a");
 
     if (fp == NULL) {
-        printf("File is not created");
+        printf("File not opened");
         return 1;
     }
-    else {
-        printf("File created successfully");
-    }
+
+    fprintf(fp, "\nWelcome to C Programming!");
+
+    printf("Data appended successfully");
 
     fclose(fp);
 
