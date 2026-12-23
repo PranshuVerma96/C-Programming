@@ -1,0 +1,31 @@
+#include<stdio.h>
+#include<stdlib.h>
+int main(){
+
+  int *ptr;
+
+  ptr = malloc(5*sizeof(int));
+
+  if(ptr == NULL){
+    printf("Memory allcation is faild");
+    return 1;
+  }
+
+   printf("Enter 5 numbers:\n");
+
+    for (int i = 0; i < 5; i++) {
+        scanf("%d", &ptr[i]);
+    }
+
+    printf("Array elements:\n");
+
+    for (int i = 0; i < 5; i++) {
+        printf("%d\n", ptr[i]);
+    }
+
+    free(ptr);
+
+    return 0;
+
+
+}
